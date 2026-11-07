@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'llistat_curt.dart';
-import 'llistat_llarg.dart';
+import 'features/layouts/presentation/llistat_curt.dart';
+import 'features/layouts/presentation/llistat_llarg.dart';
 
 void main() {
   runApp(MaterialApp(home: Principal()));
